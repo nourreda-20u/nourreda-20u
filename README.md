@@ -1,18 +1,20 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=210&section=header&text=Nour%20Reda&fontSize=52&fontColor=F8FAFC&fontAlignY=38&animation=fadeIn&desc=Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Analytics&descAlignY=60&descSize=18" width="100%" alt="Nour Reda Header" />
-</div>
 
-<div align="center">
-  <a href="https://nour-reda-portfolio.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=CS+Undergraduate+%7C+DEPI+Data+Science+Graduate;Turning+Raw+Data+into+Insights+%26+ML+Models;Python+%E2%80%A2+SQL+Server+%E2%80%A2+Scikit-learn+%E2%80%A2+Power+BI+%E2%80%A2+Streamlit" alt="Typing SVG" /></a>
-</div>
+  <p>
+    <strong>Computer Science Undergraduate · Data Science &amp; Machine Learning</strong><br/>
+    <sub>Python · SQL Server · Scikit-learn · Power BI · Streamlit</sub>
+  </p>
 
-<br/>
-
-<div align="center">
-  <a href="https://nour-reda-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/nour-reda-349b43321"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:nourreda14ou@gmail.com"><img src="https://img.shields.io/badge/Email-nourreda14ou%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=nourreda-20u&label=Profile%20Views&color=0284C7&style=for-the-badge" alt="Profile Views" />
+  <p>
+    <a href="https://nour-reda-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
+    &nbsp;&nbsp;
+    <a href="https://www.linkedin.com/in/nour-reda-349b43321"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    &nbsp;&nbsp;
+    <a href="mailto:nourreda14ou@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    &nbsp;&nbsp;
+    <img src="https://komarev.com/ghpvc/?username=nourreda-20u&label=Profile%20Views&color=0284C7&style=for-the-badge" alt="Profile Views" />
+  </p>
 </div>
 
 ---
